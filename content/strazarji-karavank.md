@@ -1,6 +1,6 @@
 ---
-title: 'Stražarji Karavank'
-description: Stražarji Karavank
+title: 'Stražarji Karavank - 2018'
+description: Stražarji Karavank - 2018
 ---
 
 {{< embed-pdf url="/strazarji-karavank.pdf" >}}

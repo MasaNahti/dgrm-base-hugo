@@ -40,9 +40,9 @@ params:
   ###    help_text: "Accessibility Statement"
   ###    help_url: "/example-page/"
   ### calls to action ###
-  main_cta:
-    text: "Nastaja nova knjiga o gorenjskih junakih v bojih za severno mejo"
-    link: "/Prospekt_knjige_Pozabljene_bitke.pdf"
+  # main_cta:
+  #   text: "Nastaja nova knjiga o gorenjskih junakih v bojih za severno mejo"
+  #   link: "/Prospekt_knjige_Pozabljene_bitke.pdf"
   footer_cta:
     text: "Kontakt"
     link: "/kontakt/"
@@ -55,13 +55,17 @@ menu:
     url: "/objave/"
     weight: 1
   - identifier: "strazarji"
-    name: "Stražarji Karavank"
+    name: "Stražarji Karavank - 2018"
     url: "/strazarji-karavank/"
     weight: 2
+  - identifier: "pozabljenebitke"
+    name: "Pozabljene bitke - 2025"
+    url: "/pozabljene-bitke"
+    weight: 3
   - identifier: "prispevki"
     name: "Prispevki in članki"
     url: "/prispevki-in-clanki/"
-    weight: 3
+    weight: 4
   - identifier: "spominski-zbornik"
     name: "Spominski zbornik ob 60-letnici bojev za severno slovensko mejo 1918-1919 (Maribor 1979)"
     url: "/spominski-zbornik-maribor/"
@@ -139,7 +143,7 @@ menu:
   - identifier: "drustvo"
     name: "Društvo"
     url: "drustvo/"
-    weight: 4
+    weight: 5
   - identifier: "o-drustvu"
     name: "O društvu"
     url: "/o-drustvu/"
