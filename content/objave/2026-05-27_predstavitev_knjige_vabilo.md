@@ -1,7 +1,6 @@
 ---
 title: "Vabilo na predstavitev znanstvene monografije Pozabljene bitke" 
 date: 2026-05-27T11:25:05-04:00
-featured_image: "/images/dogodki/naslovnica_pozabljene_bitke.png"
 draft: false
 description: "Društvo general Rudolf Maister Kranj (DGRM Kranj) - Vabilo na predstavitev znanstvene monografije Pozabljene bitke"
 summary: " "
@@ -30,9 +29,6 @@ V programu predstavitve bo v uvodu z dvema pesmima nastopil pevski zbor ZVGS »G
 Knjiga po predstavitvi ne bo v prosti prodaji. Dostavljena je bila glavnima financerjema VM SV in ZDGM ter posameznim gorenjskim občinam, ki so podprle njeno izdajo. Zainteresirani posamezniki jo bodo za prostovoljni prispevek lahko pridobili tudi po predstavitvi.
 
 Naj vam v nadaljevanju na kratko predstavimo knjigo.
-
-![](/images/dogodki/naslovnica_pozabljene_bitke.png " ")
-
 
 **Avtorji prispevkov:** dr. Gregor Antoličič, Marko Ličina, mag. Matjaž Ravbar, dr. Miha Šimac in dr. Blaž Torkar
 
