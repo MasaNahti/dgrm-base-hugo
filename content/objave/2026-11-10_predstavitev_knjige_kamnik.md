@@ -4,7 +4,7 @@ date: 2026-11-10T11:25:05-04:00
 featured_image: "/images/dogodki/2026-11-10_predstavitev_knjige_kamnik/Kamnik_2026_naslovka.jpg"
 draft: false
 description: "Društvo general Rudolf Maister Kranj (DGRM Kranj) - Predstavitev knjige Pozabljene bitke Slovenski častniki v koroških bojih 1918-1919 na Maistrovem večeru v rojstni hiši Rudolfa Maistra"
-summary: "Predstavitev knjige Pozabljene bitke - Slovenski častniki v koroških bojih 1918 – 1919 4. novembra 2026 zvečer na rednem Maistrovem večeru, ki ga organizirajo vsak mesec v rojstni hiši Rudolfa Maistra na Šutni in je dislocirana enota Medobčinskega muzeja Kamnik, je začela strokovna sodelavka muzeja in vodja enote Alenka Juvan ..."
+summary: " "
 ---
 
 Tekst in fotografije: Roman Nahtigal 
